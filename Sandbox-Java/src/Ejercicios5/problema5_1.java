@@ -6,14 +6,22 @@ public class problema5_1 {
     public static void main(String[] args) {
 
         Scanner scanner = new Scanner(System.in);
-        int numeros = scanner.nextInt();
+        int valor, suma = 0, cantidad = 0;
+        double promedio;
 
-        for (int i = 0; i < numeros; i++){
-            System.out.printf("Ingrese un numero: ");
-            double acumulador = numeros;
-
+        do {
+            System.out.printf("ingres los numeros (0 cancela) : ");
+            valor = scanner.nextInt();
+            if (valor != 0){
+                suma += valor;
+                cantidad++;
             }
+        } while (valor != 0); {
+            promedio = suma / cantidad;
+            System.out.println("Ingresaste " + cantidad + "numeros.");
+            System.out.println("Suma: " + suma + " , " + "Promedio: " + promedio);
+        }
+        }
 
     }
 
-    }
