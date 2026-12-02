@@ -10,11 +10,11 @@ public class problema6_3 {
         System.out.printf("n: ");
         int n = scanner.nextInt();
 
-        for (int i = 1; i < n; i++) {
+        for (int i = 1; i <= n; i++) {
             int doble = i * 2;
             int cuadrado = i * i;
 
-            System.out.printf("%4d %4d %4d%n", i , doble , cuadrado);
+            System.out.printf("%4d %4d %4d%n", i, doble, cuadrado);
         }
 
     }
