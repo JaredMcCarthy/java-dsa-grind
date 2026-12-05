@@ -1,11 +1,9 @@
-package Ejercicios5;
-
-import com.sun.source.doctree.EscapeTree;
+package Ejercicios4;
 
 import java.util.Scanner;
 import java.util.Random;
 
-public class problema5_2 {
+public class problema4_2 {
     public static void main(String[] args) {
 
         boolean salir = false;
