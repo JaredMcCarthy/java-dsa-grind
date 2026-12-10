@@ -6,7 +6,6 @@ public class problema7_2 {
     public static void main(String[] args) {
 
         Scanner scanner = new Scanner(System.in);
-
         System.out.printf("Ingrese n: ");
         int n = scanner.nextInt();
 
