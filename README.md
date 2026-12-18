@@ -15,6 +15,7 @@ Todo lo que practico para la clase de Estructura de Datos y Algoritmos.
 - Exámenes
 - Un proyecto por cada tema: listas, pilas, colas, recursividad, hash, encriptación
 - Una carpeta con 30 ejercicios que uso para practicar Java porque la carrera lo usa bastante.
+- Todo esta dividido entre las carpetas de Examenes, Ejercicios de Clase y Problemas individuales.
 
 Cada carpeta es un tema. Cada tema tiene su `src/`.
 
